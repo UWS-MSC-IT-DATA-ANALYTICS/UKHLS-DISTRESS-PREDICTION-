@@ -1,0 +1,9 @@
+# Normalise line endings so Windows and Mac edits do not show as whole-file changes
+* text=auto eol=lf
+*.bat text eol=crlf
+*.png binary
+*.jpg binary
+*.docx binary
+*.pdf binary
+*.joblib binary
+*.pkl binary
