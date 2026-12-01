@@ -1,0 +1,19 @@
+# ---- UK Data Service licence: never commit survey data or anything derived at record level ----
+*.dta
+*.sav
+*.tab
+UKDA-*/
+pipeline_outputs/private_do_not_share/
+*.joblib
+split_*.csv
+
+# logs and local files
+dashboard_log.txt
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+
+# no archives or record-level tables in this code-only repository
+*.zip
+*.csv
